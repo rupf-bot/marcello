@@ -348,18 +348,7 @@
 
       <div class="proj-item reveal delay-1" id="projekt-wertstrom" data-filter="strategie insights ai-transformation" style="grid-column:span 6;">
         <div class="proj-detail-card">
-          <div class="proj-slider" style="background:#13233a;">
-            <div id="wsTrack" class="proj-slider-track">
-              <img loading="lazy" src="img/projekt-wertstrom/wertstrom-01.jpg" class="proj-slide" alt="Schema: Drei Wertströme fliessen quer durch die Produktteams einer Matrixorganisation, vom Nutzer am Anfang bis zum Nutzer am Ende." />
-              <img loading="lazy" src="img/projekt-wertstrom/wertstrom-02.jpg" class="proj-slide" alt="Drei Wertströme kreuzen vier Produktteams und verlaufen quer zur vertikalen Organisation." />
-            </div>
-            <button class="proj-slider-btn prev" onclick="wsSlide(-1)" aria-label="Zurück">&#8592;</button>
-            <button class="proj-slider-btn next" onclick="wsSlide(1)" aria-label="Weiter">&#8594;</button>
-            <div class="proj-slider-dots">
-              <span id="wsDot0" class="proj-dot active" onclick="wsSlideTo(0)"></span>
-              <span id="wsDot1" class="proj-dot" onclick="wsSlideTo(1)"></span>
-            </div>
-          </div>
+          <img loading="lazy" src="img/projekt-wertstrom/wertstrom-01.jpg" class="proj-detail-img" alt="Schema: Drei Wertströme fliessen quer durch die Produktteams einer Matrixorganisation, vom Nutzer am Anfang bis zum Nutzer am Ende." />
           <div class="proj-detail-text">
             <div class="proj-detail-eyebrow">Projekt 05</div>
             <h2 class="proj-detail-title" data-en="Value Flows Across the Organisation.">Wert fliesst quer zur Organisation.</h2>
@@ -1451,7 +1440,6 @@
   (function(){var cur=0,tot=2;function upd(){var t=document.getElementById('mentoringTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('mentoringDot'+j);if(d)d.style.background=j===cur?'#737FDF':'rgba(255,255,255,.45)';}}window.mentoringSlide=function(d){cur=(cur+d+tot)%tot;upd();};})();
   (function(){var cur=0,tot=2;function upd(){var t=document.getElementById('aiTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('aiDot'+j);if(d)d.style.background=j===cur?'#737FDF':'rgba(255,255,255,.45)';}}window.aiSlide=function(d){cur=(cur+d+tot)%tot;upd();};window.aiSlideTo=function(i){cur=i;upd();};})();
   (function(){var cur=0,tot=2;function upd(){var t=document.getElementById('agxTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('agxDot'+j);if(d)d.classList.toggle('active',j===cur);}}window.agxSlide=function(d){cur=(cur+d+tot)%tot;upd();};window.agxSlideTo=function(i){cur=i;upd();};})();
-  (function(){var cur=0,tot=2;function upd(){var t=document.getElementById('wsTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('wsDot'+j);if(d)d.classList.toggle('active',j===cur);}}window.wsSlide=function(d){cur=(cur+d+tot)%tot;upd();};window.wsSlideTo=function(i){cur=i;upd();};})();
   (function(){var cur=0,tot=2;function upd(){var t=document.getElementById('postTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('postDot'+j);if(d)d.style.background=j===cur?'#737FDF':'rgba(255,255,255,.45)';}}window.postSlide=function(d){cur=(cur+d+tot)%tot;upd();};window.postSlideTo=function(i){cur=i;upd();};})();
   (function(){var cur=0,tot=3;function upd(){var t=document.getElementById('sgkbTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('sgkbDot'+j);if(d)d.style.background=j===cur?'#737FDF':'rgba(255,255,255,.45)';}}window.sgkbSlide=function(d){cur=(cur+d+tot)%tot;upd();};window.sgkbSlideTo=function(i){cur=i;upd();};})();
   (function(){var cur=0,tot=5;function upd(){var t=document.getElementById('stTrack');if(!t)return;t.style.transform='translateX(-'+(cur*100)+'%)';for(var j=0;j<tot;j++){var d=document.getElementById('stDot'+j);if(d)d.style.background=j===cur?'#737FDF':'rgba(255,255,255,.45)';}}window.stSlide=function(d){cur=(cur+d+tot)%tot;upd();};window.stSlideTo=function(i){cur=i;upd();};})();
